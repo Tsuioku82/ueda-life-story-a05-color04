@@ -132,7 +132,7 @@ all('[data-image]').forEach(button=>button.onclick=()=>{
  const src=one('#'+button.dataset.image)
  const big=viewer.querySelector('img')
  big.src=src.currentSrc||src.src;big.alt=src.alt
- one('#caption').textContent=src.closest('figure')?.querySelector('figcaption').textContent || '上田儀一さん'
+ one('#caption').textContent=src.closest('figure')?.querySelector('figcaption').textContent || '上田義一さん'
  viewer.showModal();setZoom(false);syncSnow()
 })
 one('#read').onclick=()=>{one('#original').showModal();syncSnow()}
